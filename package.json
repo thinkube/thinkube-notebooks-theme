@@ -180,7 +180,9 @@
         ]
     },
     "resolutions": {
-        "webpack": "~5.106.0"
+        "webpack": "~5.106.0",
+        "sanitize-html": "^2.18.2",
+        "@typescript-eslint/typescript-estree/minimatch": "^9.0.9"
     },
     "stylelint": {
         "extends": [
