@@ -273,7 +273,6 @@ all of MD as it is not optimized for dense, information rich UIs.
   /* A custom blend of MD grey and blue 600
    * See https://meyerweb.com/eric/tools/color-blend/#546E7A:1E88E5:5:hex */
   --jp-cell-inprompt-font-color: #006680; /* the logo teal */
-
   --jp-cell-outprompt-font-color: #7f5100; /* sand 700 */
 
   /* Notebook specific styles */
