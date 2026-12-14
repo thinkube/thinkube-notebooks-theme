@@ -2282,6 +2282,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@jupyterlab/core-meta@npm:^4.6.7":
+  version: 4.6.7
+  resolution: "@jupyterlab/core-meta@npm:4.6.7"
+  checksum: 664490b541286399965be8a040a5584cef9fd2dc3b0e2e18b7e5d9ca97675620e35db89042bc21ed37c53851d635ffc1c6926c2ffe208166947b227abfa07b97
+  languageName: node
+  linkType: hard
+
 "@jupyterlab/coreutils@npm:^6.6.3":
   version: 6.6.3
   resolution: "@jupyterlab/coreutils@npm:6.6.3"
@@ -9777,6 +9784,7 @@ __metadata:
     "@jupyterlab/application": ^4.0.0
     "@jupyterlab/apputils": ^4.0.0
     "@jupyterlab/builder": ^4.0.0
+    "@jupyterlab/core-meta": ^4.6.7
     "@jupyterlab/mermaid": ^4.1.0
     "@jupyterlab/settingregistry": ^4.0.0
     "@jupyterlab/testutils": ^4.0.0
